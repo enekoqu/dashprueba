@@ -1,0 +1,8 @@
+streamlit
+pandas
+numpy
+plotly
+geopandas
+shapely
+pyarrow
+pySpainMobility
